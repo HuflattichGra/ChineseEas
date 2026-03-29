@@ -1,0 +1,61 @@
+[
+  {
+    "term": "你好",
+    "title": "你好",
+    "pageUrl": "https://zh.wiktionary.org/wiki/%E4%BD%A0%E5%A5%BD",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Zh_n%C7%90_h%C7%8Eo.ogg/Zh_n%C7%90_h%C7%8Eo.ogg.mp3",
+    "audioMp3": [
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Zh_n%C7%90_h%C7%8Eo.ogg/Zh_n%C7%90_h%C7%8Eo.ogg.mp3",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Zh-yue-%E4%BD%A0%E5%A5%BD.opus/Zh-yue-%E4%BD%A0%E5%A5%BD.opus.mp3",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5f/Cdo_hello.ogg/Cdo_hello.ogg.mp3"
+    ],
+    "audioOgg": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/7d/Zh_n%C7%90_h%C7%8Eo.ogg",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7d/Zh-yue-%E4%BD%A0%E5%A5%BD.opus",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Zh-yue-%E4%BD%A0%E5%A5%BD.opus/Zh-yue-%E4%BD%A0%E5%A5%BD.opus.ogg",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5f/Cdo_hello.ogg"
+    ],
+    "success": true
+  },
+  {
+    "term": "谢谢",
+    "title": "謝謝",
+    "pageUrl": "https://zh.wiktionary.org/wiki/%E8%B0%A2%E8%B0%A2",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1f/Zh-xi%C3%A8xie.ogg/Zh-xi%C3%A8xie.ogg.mp3",
+    "audioMp3": [
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1f/Zh-xi%C3%A8xie.ogg/Zh-xi%C3%A8xie.ogg.mp3",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5b/Cdo_thanks.ogg/Cdo_thanks.ogg.mp3",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/Zh-wuu-%E8%AC%9D%E8%AC%9D.opus/Zh-wuu-%E8%AC%9D%E8%AC%9D.opus.mp3"
+    ],
+    "audioOgg": [
+      "https://upload.wikimedia.org/wikipedia/commons/1/1f/Zh-xi%C3%A8xie.ogg",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5b/Cdo_thanks.ogg",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f4/Zh-wuu-%E8%AC%9D%E8%AC%9D.opus",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/Zh-wuu-%E8%AC%9D%E8%AC%9D.opus/Zh-wuu-%E8%AC%9D%E8%AC%9D.opus.ogg"
+    ],
+    "success": true
+  },
+  {
+    "term": "晚安",
+    "title": "晚安",
+    "pageUrl": "https://zh.wiktionary.org/wiki/%E6%99%9A%E5%AE%89",
+    "audioUrl": null,
+    "audioMp3": [],
+    "audioOgg": [],
+    "success": true
+  },
+  {
+    "term": "我爱你",
+    "title": "我愛你",
+    "pageUrl": "https://zh.wiktionary.org/wiki/%E6%88%91%E7%88%B1%E4%BD%A0",
+    "audioUrl": null,
+    "audioMp3": [],
+    "audioOgg": [],
+    "success": true
+  },
+  {
+    "term": "我想你",
+    "success": false,
+    "error": "Failed to fetch 我想你: 404 Not Found"
+  }
+]

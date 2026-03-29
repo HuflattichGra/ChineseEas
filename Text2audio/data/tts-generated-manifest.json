@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "001-ai",
+    "text": "爱",
+    "type": "word",
+    "audioUrl": "/audio/generated/001-ai.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "002-ba",
+    "text": "八",
+    "type": "word",
+    "audioUrl": "/audio/generated/002-ba.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "003-baba",
+    "text": "爸爸",
+    "type": "word",
+    "audioUrl": "/audio/generated/003-baba.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "004-beizi",
+    "text": "杯子",
+    "type": "word",
+    "audioUrl": "/audio/generated/004-beizi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "005-beijing",
+    "text": "北京",
+    "type": "word",
+    "audioUrl": "/audio/generated/005-beijing.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "006-ben",
+    "text": "本",
+    "type": "word",
+    "audioUrl": "/audio/generated/006-ben.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "007-bukeqi",
+    "text": "不客气",
+    "type": "phrase",
+    "audioUrl": "/audio/generated/007-bukeqi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "008-bu",
+    "text": "不",
+    "type": "word",
+    "audioUrl": "/audio/generated/008-bu.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "009-cai",
+    "text": "菜",
+    "type": "word",
+    "audioUrl": "/audio/generated/009-cai.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "010-cha",
+    "text": "茶",
+    "type": "word",
+    "audioUrl": "/audio/generated/010-cha.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "011-chi",
+    "text": "吃",
+    "type": "word",
+    "audioUrl": "/audio/generated/011-chi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "012-chuzuche",
+    "text": "出租车",
+    "type": "word",
+    "audioUrl": "/audio/generated/012-chuzuche.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "013-da-dianhua",
+    "text": "打电话",
+    "type": "phrase",
+    "audioUrl": "/audio/generated/013-da-dianhua.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "014-da",
+    "text": "大",
+    "type": "word",
+    "audioUrl": "/audio/generated/014-da.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "015-de",
+    "text": "的",
+    "type": "word",
+    "audioUrl": "/audio/generated/015-de.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "016-dian",
+    "text": "点",
+    "type": "word",
+    "audioUrl": "/audio/generated/016-dian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "017-diannao",
+    "text": "电脑",
+    "type": "word",
+    "audioUrl": "/audio/generated/017-diannao.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "018-dianshi",
+    "text": "电视",
+    "type": "word",
+    "audioUrl": "/audio/generated/018-dianshi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "019-dianying",
+    "text": "电影",
+    "type": "word",
+    "audioUrl": "/audio/generated/019-dianying.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "020-dongxi",
+    "text": "东西",
+    "type": "word",
+    "audioUrl": "/audio/generated/020-dongxi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "021-dou",
+    "text": "都",
+    "type": "word",
+    "audioUrl": "/audio/generated/021-dou.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "022-du",
+    "text": "读",
+    "type": "word",
+    "audioUrl": "/audio/generated/022-du.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "023-duibuqi",
+    "text": "对不起",
+    "type": "phrase",
+    "audioUrl": "/audio/generated/023-duibuqi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "024-duo",
+    "text": "多",
+    "type": "word",
+    "audioUrl": "/audio/generated/024-duo.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "025-duoshao",
+    "text": "多少",
+    "type": "word",
+    "audioUrl": "/audio/generated/025-duoshao.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "026-erzi",
+    "text": "儿子",
+    "type": "word",
+    "audioUrl": "/audio/generated/026-erzi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "027-er",
+    "text": "二",
+    "type": "word",
+    "audioUrl": "/audio/generated/027-er.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "028-fandian",
+    "text": "饭店",
+    "type": "word",
+    "audioUrl": "/audio/generated/028-fandian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "029-feiji",
+    "text": "飞机",
+    "type": "word",
+    "audioUrl": "/audio/generated/029-feiji.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "030-fenzhong",
+    "text": "分钟",
+    "type": "word",
+    "audioUrl": "/audio/generated/030-fenzhong.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "031-gaoxing",
+    "text": "高兴",
+    "type": "word",
+    "audioUrl": "/audio/generated/031-gaoxing.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "032-ge",
+    "text": "个",
+    "type": "word",
+    "audioUrl": "/audio/generated/032-ge.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "033-gongzuo",
+    "text": "工作",
+    "type": "word",
+    "audioUrl": "/audio/generated/033-gongzuo.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "034-hanyu",
+    "text": "汉语",
+    "type": "word",
+    "audioUrl": "/audio/generated/034-hanyu.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "035-hao",
+    "text": "好",
+    "type": "word",
+    "audioUrl": "/audio/generated/035-hao.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "036-hao-date",
+    "text": "号",
+    "type": "word",
+    "audioUrl": "/audio/generated/036-hao-date.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "037-he",
+    "text": "喝",
+    "type": "word",
+    "audioUrl": "/audio/generated/037-he.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "038-he-and",
+    "text": "和",
+    "type": "word",
+    "audioUrl": "/audio/generated/038-he-and.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "039-hen",
+    "text": "很",
+    "type": "word",
+    "audioUrl": "/audio/generated/039-hen.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "040-houmian",
+    "text": "后面",
+    "type": "word",
+    "audioUrl": "/audio/generated/040-houmian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "041-hui-return",
+    "text": "回",
+    "type": "word",
+    "audioUrl": "/audio/generated/041-hui-return.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  }
+  ,
+  {
+    "id": "042-hui-can",
+    "text": "会",
+    "type": "word",
+    "audioUrl": "/audio/generated/042-hui-can.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "043-ji",
+    "text": "几",
+    "type": "word",
+    "audioUrl": "/audio/generated/043-ji.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "044-jia",
+    "text": "家",
+    "type": "word",
+    "audioUrl": "/audio/generated/044-jia.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "045-jiao",
+    "text": "叫",
+    "type": "word",
+    "audioUrl": "/audio/generated/045-jiao.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "046-jintian",
+    "text": "今天",
+    "type": "word",
+    "audioUrl": "/audio/generated/046-jintian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "047-jiu",
+    "text": "九",
+    "type": "word",
+    "audioUrl": "/audio/generated/047-jiu.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "048-kai",
+    "text": "开",
+    "type": "word",
+    "audioUrl": "/audio/generated/048-kai.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "049-kan",
+    "text": "看",
+    "type": "word",
+    "audioUrl": "/audio/generated/049-kan.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "050-kanjian",
+    "text": "看见",
+    "type": "word",
+    "audioUrl": "/audio/generated/050-kanjian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "051-kuai",
+    "text": "块",
+    "type": "word",
+    "audioUrl": "/audio/generated/051-kuai.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "052-lai",
+    "text": "来",
+    "type": "word",
+    "audioUrl": "/audio/generated/052-lai.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "053-laoshi",
+    "text": "老师",
+    "type": "word",
+    "audioUrl": "/audio/generated/053-laoshi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "054-le",
+    "text": "了",
+    "type": "word",
+    "audioUrl": "/audio/generated/054-le.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "055-leng",
+    "text": "冷",
+    "type": "word",
+    "audioUrl": "/audio/generated/055-leng.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "056-li",
+    "text": "里",
+    "type": "word",
+    "audioUrl": "/audio/generated/056-li.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "057-ling",
+    "text": "零",
+    "type": "word",
+    "audioUrl": "/audio/generated/057-ling.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "058-liu",
+    "text": "六",
+    "type": "word",
+    "audioUrl": "/audio/generated/058-liu.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "059-mama",
+    "text": "妈妈",
+    "type": "word",
+    "audioUrl": "/audio/generated/059-mama.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "060-ma",
+    "text": "吗",
+    "type": "word",
+    "audioUrl": "/audio/generated/060-ma.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "061-mai",
+    "text": "买",
+    "type": "word",
+    "audioUrl": "/audio/generated/061-mai.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "062-meiguanxi",
+    "text": "没关系",
+    "type": "phrase",
+    "audioUrl": "/audio/generated/062-meiguanxi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "063-meiyou",
+    "text": "没有",
+    "type": "word",
+    "audioUrl": "/audio/generated/063-meiyou.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "064-mifan",
+    "text": "米饭",
+    "type": "word",
+    "audioUrl": "/audio/generated/064-mifan.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "065-mingtian",
+    "text": "明天",
+    "type": "word",
+    "audioUrl": "/audio/generated/065-mingtian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "066-mingzi",
+    "text": "名字",
+    "type": "word",
+    "audioUrl": "/audio/generated/066-mingzi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "067-na",
+    "text": "哪",
+    "type": "word",
+    "audioUrl": "/audio/generated/067-na.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "068-nar-where",
+    "text": "哪儿",
+    "type": "word",
+    "audioUrl": "/audio/generated/068-nar-where.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "069-nar-that",
+    "text": "那儿",
+    "type": "word",
+    "audioUrl": "/audio/generated/069-nar-that.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "070-ne",
+    "text": "呢",
+    "type": "word",
+    "audioUrl": "/audio/generated/070-ne.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "071-neng",
+    "text": "能",
+    "type": "word",
+    "audioUrl": "/audio/generated/071-neng.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "072-ni",
+    "text": "你",
+    "type": "word",
+    "audioUrl": "/audio/generated/072-ni.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "073-nian",
+    "text": "年",
+    "type": "word",
+    "audioUrl": "/audio/generated/073-nian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "074-nver",
+    "text": "女儿",
+    "type": "word",
+    "audioUrl": "/audio/generated/074-nver.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "075-pengyou",
+    "text": "朋友",
+    "type": "word",
+    "audioUrl": "/audio/generated/075-pengyou.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "076-piaoliang",
+    "text": "漂亮",
+    "type": "word",
+    "audioUrl": "/audio/generated/076-piaoliang.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "077-pingguo",
+    "text": "苹果",
+    "type": "word",
+    "audioUrl": "/audio/generated/077-pingguo.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "078-qi",
+    "text": "七",
+    "type": "word",
+    "audioUrl": "/audio/generated/078-qi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "079-qian",
+    "text": "钱",
+    "type": "word",
+    "audioUrl": "/audio/generated/079-qian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "080-qianmian",
+    "text": "前面",
+    "type": "word",
+    "audioUrl": "/audio/generated/080-qianmian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "081-qing",
+    "text": "请",
+    "type": "word",
+    "audioUrl": "/audio/generated/081-qing.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "082-qu",
+    "text": "去",
+    "type": "word",
+    "audioUrl": "/audio/generated/082-qu.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "083-re",
+    "text": "热",
+    "type": "word",
+    "audioUrl": "/audio/generated/083-re.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "084-ren",
+    "text": "人",
+    "type": "word",
+    "audioUrl": "/audio/generated/084-ren.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "085-renshi",
+    "text": "认识",
+    "type": "word",
+    "audioUrl": "/audio/generated/085-renshi.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "086-san",
+    "text": "三",
+    "type": "word",
+    "audioUrl": "/audio/generated/086-san.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "087-shangdian",
+    "text": "商店",
+    "type": "word",
+    "audioUrl": "/audio/generated/087-shangdian.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "088-shang",
+    "text": "上",
+    "type": "word",
+    "audioUrl": "/audio/generated/088-shang.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "089-shangwu",
+    "text": "上午",
+    "type": "word",
+    "audioUrl": "/audio/generated/089-shangwu.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "090-shao",
+    "text": "少",
+    "type": "word",
+    "audioUrl": "/audio/generated/090-shao.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "091-shei",
+    "text": "谁",
+    "type": "word",
+    "audioUrl": "/audio/generated/091-shei.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "092-shenme",
+    "text": "什么",
+    "type": "word",
+    "audioUrl": "/audio/generated/092-shenme.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "093-shi-ten",
+    "text": "十",
+    "type": "word",
+    "audioUrl": "/audio/generated/093-shi-ten.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "094-shihou",
+    "text": "时候",
+    "type": "word",
+    "audioUrl": "/audio/generated/094-shihou.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "095-shi-be",
+    "text": "是",
+    "type": "word",
+    "audioUrl": "/audio/generated/095-shi-be.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "096-shu",
+    "text": "书",
+    "type": "word",
+    "audioUrl": "/audio/generated/096-shu.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "097-shui",
+    "text": "水",
+    "type": "word",
+    "audioUrl": "/audio/generated/097-shui.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "098-shuiguo",
+    "text": "水果",
+    "type": "word",
+    "audioUrl": "/audio/generated/098-shuiguo.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "099-shuijiao",
+    "text": "睡觉",
+    "type": "phrase",
+    "audioUrl": "/audio/generated/099-shuijiao.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  },
+  {
+    "id": "100-shuo",
+    "text": "说",
+    "type": "word",
+    "audioUrl": "/audio/generated/100-shuo.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "0%",
+    "locale": "zh-CN",
+    "provider": "azure-speech"
+  }
+]
