@@ -2,7 +2,7 @@
 
 import { AppShell } from "@/components/app-shell";
 import { GoogleSignInButton } from "@/components/google-signin-button";
-import { ProgressSummary } from "@/components/progress-summary";
+import { copy, uiPrimary, uiSecondary } from "@/lib/copy";
 import { useAppStore } from "@/store/app-store";
 
 export default function ProfilePage() {
@@ -10,25 +10,37 @@ export default function ProfilePage() {
   const authLoading = useAppStore((state) => state.authLoading);
   const authError = useAppStore((state) => state.authError);
   const progress = useAppStore((state) => state.progress);
-  const today = useAppStore((state) => state.today);
   const signInWithGoogle = useAppStore((state) => state.signInWithGoogle);
   const signOutUser = useAppStore((state) => state.signOutUser);
 
-  return (
-    <AppShell title="Profile" subtitle="Your progress and account status.">
-      <ProgressSummary
-        learnedToday={today.completedIds.length}
-        dailyTarget={3}
-        totalLearned={progress.totalLearnedCount}
-        streak={progress.currentStreak}
-      />
+  const weeklyCompletion = `${Math.min(100, Math.round((progress.weeklyCompletedDates.length / 7) * 100))}%`;
 
-      <section className="surface-card fade-slide-in p-4">
-        <p className="text-sm text-[var(--muted)]">Account</p>
+  return (
+    <AppShell title={uiPrimary(copy.profile.title)} subtitle={uiPrimary(copy.profile.subtitle)} subtitleSecondary={uiSecondary(copy.profile.subtitle)}>
+      <section className="grid grid-cols-3 gap-3">
+        <div className="surface-card p-3">
+          <p className="text-xs text-[var(--text-tertiary)]">{uiPrimary(copy.profile.totalLearned)}</p>
+          <p className="copy-secondary">{uiSecondary(copy.profile.totalLearned)}</p>
+          <p className="text-xl font-semibold">{progress.totalLearnedCount}</p>
+        </div>
+        <div className="surface-card p-3">
+          <p className="text-xs text-[var(--text-tertiary)]">{uiPrimary(copy.profile.streak)}</p>
+          <p className="copy-secondary">{uiSecondary(copy.profile.streak)}</p>
+          <p className="text-xl font-semibold">{progress.currentStreak}</p>
+        </div>
+        <div className="surface-card p-3">
+          <p className="text-xs text-[var(--text-tertiary)]">{uiPrimary(copy.profile.weekly)}</p>
+          <p className="copy-secondary">{uiSecondary(copy.profile.weekly)}</p>
+          <p className="text-xl font-semibold">{weeklyCompletion}</p>
+        </div>
+      </section>
+
+      <section className="surface-card p-4">
+        <p className="text-sm text-[var(--text-secondary)]">Account</p>
         {authUser ? (
           <div className="mt-2">
-            <p className="text-base font-semibold text-[var(--ink)]">{authUser.displayName ?? "Signed in"}</p>
-            <p className="text-sm text-[var(--muted)]">{authUser.email ?? "Google account"}</p>
+            <p className="text-base font-semibold">{authUser.displayName ?? "Signed in"}</p>
+            <p className="text-sm text-[var(--text-tertiary)]">{authUser.email ?? "Google account"}</p>
             <button
               type="button"
               onClick={() => {
@@ -36,26 +48,24 @@ export default function ProfilePage() {
               }}
               className="btn-secondary mt-3 px-4 py-2 text-sm font-medium"
             >
-              Sign out
+              {uiPrimary(copy.profile.signOut)}
             </button>
           </div>
         ) : (
           <div className="mt-3 space-y-3">
+            <p className="text-sm text-[var(--text-secondary)]">{uiPrimary(copy.profile.accountPrompt)}</p>
+            <p className="copy-secondary">{uiSecondary(copy.profile.accountPrompt)}</p>
             <GoogleSignInButton
               loading={authLoading}
               onClick={() => {
                 void signInWithGoogle();
               }}
             />
-            <p className="text-xs text-[var(--muted)]">
-              You can learn fully without signing in. Sign in when you want cross-device sync.
-            </p>
           </div>
         )}
 
-        {authError ? <p className="mt-3 text-xs text-[#8c4f58]">{authError}</p> : null}
+        {authError ? <p className="mt-3 text-xs text-[var(--state-danger)]">{authError}</p> : null}
       </section>
     </AppShell>
   );
 }
-

@@ -1,116 +1,173 @@
 ﻿"use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
 import { AppShell } from "@/components/app-shell";
 import { EmptyState } from "@/components/empty-state";
-import { QuizCard } from "@/components/quiz-card";
-import { buildMcqQuestion, getReviewCandidates } from "@/lib/review-helpers";
+import { copy, uiPrimary, uiSecondary } from "@/lib/copy";
+import { buildMcqQuestion } from "@/lib/review-helpers";
 import { useAppStore } from "@/store/app-store";
-import { ReviewMode, ReviewQuestion } from "@/types/review";
 
-function buildQuestions(mode: ReviewMode, candidates: ReturnType<typeof getReviewCandidates>, allItems: typeof candidates): ReviewQuestion[] {
-  if (mode === "flashcard") {
-    return candidates.map((item) => ({
-      id: `flash_${item.id}`,
-      itemId: item.id,
-      mode,
-      prompt: item.chinese,
-      correctAnswer: item.english,
-    }));
-  }
-
-  return candidates.map((item) => buildMcqQuestion(item, allItems));
-}
+const ratingButtons: Array<{ key: "again" | "hard" | "good" | "easy"; className: string }> = [
+  { key: "again", className: "bg-[#f7e3e3] text-[var(--state-danger)]" },
+  { key: "hard", className: "bg-[#f3eadb] text-[var(--state-warning)]" },
+  { key: "good", className: "bg-[#e3efe7] text-[var(--state-success)]" },
+  { key: "easy", className: "bg-[#d8ecdf] text-[#185f3a]" },
+];
 
 export default function ReviewPage() {
+  const router = useRouter();
   const items = useAppStore((state) => state.items);
   const progress = useAppStore((state) => state.progress);
-  const today = useAppStore((state) => state.today);
-  const reviewState = useAppStore((state) => state.reviewState);
-  const recordReviewItem = useAppStore((state) => state.recordReviewItem);
+  const todayMission = useAppStore((state) => state.todayMission);
+  const reviewSession = useAppStore((state) => state.reviewSession);
+  const startReviewSession = useAppStore((state) => state.startReviewSession);
+  const setReviewMode = useAppStore((state) => state.setReviewMode);
+  const recordReviewRating = useAppStore((state) => state.recordReviewRating);
+  const buildResultSnapshot = useAppStore((state) => state.buildResultSnapshot);
 
-  const [mode, setMode] = useState<ReviewMode>(reviewState.lastMode ?? "flashcard");
-  const [index, setIndex] = useState(0);
-  const [correctCount, setCorrectCount] = useState(0);
+  const [revealed, setRevealed] = useState(false);
+  const [selectedChoice, setSelectedChoice] = useState<string | null>(null);
 
-  const candidateIds = useMemo(
-    () => Array.from(new Set([...today.completedIds, ...progress.learnedItemIds, ...progress.favoriteItemIds, ...reviewState.recentItemIds])),
-    [today.completedIds, progress.learnedItemIds, progress.favoriteItemIds, reviewState.recentItemIds],
-  );
-
-  const candidates = useMemo(() => getReviewCandidates(items, candidateIds), [items, candidateIds]);
-  const questions = useMemo(() => buildQuestions(mode, candidates, items), [mode, candidates, items]);
-
-  const current = questions[index];
-  const completed = index >= questions.length;
-
-  const handleAnswer = (correct: boolean) => {
-    if (!current) {
-      return;
+  useEffect(() => {
+    if (!reviewSession.queue.length) {
+      startReviewSession("flashcard");
     }
+  }, [reviewSession.queue.length, startReviewSession]);
 
-    if (correct) {
-      setCorrectCount((value) => value + 1);
+  const currentId = reviewSession.queue[reviewSession.index];
+  const currentItem = items.find((item) => item.id === currentId);
+  const done = reviewSession.index >= reviewSession.queue.length && reviewSession.queue.length > 0;
+
+  const mcqQuestion = useMemo(() => {
+    if (!currentItem) {
+      return null;
     }
+    return buildMcqQuestion(currentItem, items);
+  }, [currentItem, items]);
 
-    recordReviewItem(current.itemId, mode);
-    setIndex((value) => value + 1);
-  };
+  if (!reviewSession.queue.length && !done) {
+    return (
+      <AppShell title={uiPrimary(copy.review.title)} subtitle={uiPrimary(copy.review.subtitle)} subtitleSecondary={uiSecondary(copy.review.subtitle)}>
+        <EmptyState title="Nothing to review yet" description="Start learning first, then come back." />
+      </AppShell>
+    );
+  }
 
-  const restart = (nextMode = mode) => {
-    setMode(nextMode);
-    setIndex(0);
-    setCorrectCount(0);
-  };
+  if (done) {
+    return (
+      <AppShell title={uiPrimary(copy.review.title)} subtitle={uiPrimary(copy.review.subtitle)} subtitleSecondary={uiSecondary(copy.review.subtitle)}>
+        <section className="surface-card p-4">
+          <p className="text-lg font-semibold">{uiPrimary(copy.review.complete)}</p>
+          <p className="copy-secondary">{uiSecondary(copy.review.complete)}</p>
+          <button
+            type="button"
+            onClick={() => {
+              buildResultSnapshot();
+              router.push("/result");
+            }}
+            className="btn-primary mt-3 px-4 py-2 text-sm"
+          >
+            {uiPrimary(copy.review.viewSummary)}
+          </button>
+        </section>
+      </AppShell>
+    );
+  }
 
   return (
-    <AppShell title="Review" subtitle="Short sessions, low pressure.">
-      <div className="surface-card fade-slide-in p-3">
-        <div className="grid grid-cols-2 gap-2">
-          <button
-            type="button"
-            onClick={() => restart("flashcard")}
-            className={`rounded-xl px-3 py-2 text-sm font-medium transition ${
-              mode === "flashcard" ? "chip-active" : "bg-[#edf3ef] text-[#597064]"
-            }`}
-          >
-            Flashcards
-          </button>
-          <button
-            type="button"
-            onClick={() => restart("mcq")}
-            className={`rounded-xl px-3 py-2 text-sm font-medium transition ${
-              mode === "mcq" ? "chip-active" : "bg-[#edf3ef] text-[#597064]"
-            }`}
-          >
-            Meaning match
-          </button>
-        </div>
-      </div>
+    <AppShell title={uiPrimary(copy.review.title)} subtitle={uiPrimary(copy.review.subtitle)} subtitleSecondary={uiSecondary(copy.review.subtitle)}>
+      <section className="surface-card p-4">
+        <p className="text-sm text-[var(--text-secondary)]">
+          {`${uiPrimary(copy.review.queue)} ${todayMission.dueCount} · ${uiPrimary(copy.review.wrong)} ${progress.wrongItemIds.length}`}
+        </p>
+        <p className="copy-secondary">{`${uiPrimary(copy.review.completed)} ${reviewSession.index}/${reviewSession.queue.length}`}</p>
 
-      {questions.length === 0 ? (
-        <EmptyState
-          title="Nothing to review yet"
-          description="Mark a few items as learned from Today or Vocabulary, then come back here."
-        />
-      ) : completed ? (
-        <div className="surface-card fade-slide-in p-5">
-          <p className="text-lg font-semibold text-[var(--ink)]">Session complete</p>
-          <p className="mt-1 text-sm text-[var(--muted)]">
-            Correct: {correctCount} / {questions.length}
-          </p>
+        <div className="mt-3 grid grid-cols-2 gap-2">
           <button
             type="button"
-            onClick={() => restart()}
-            className="btn-primary mt-4 px-4 py-2 text-sm"
+            onClick={() => {
+              setReviewMode("flashcard");
+              setRevealed(false);
+              setSelectedChoice(null);
+            }}
+            className={`rounded-xl px-3 py-2 text-sm ${reviewSession.mode === "flashcard" ? "tab-item active" : "btn-secondary"}`}
           >
-            Review again
+            {uiPrimary(copy.review.flashcard)}
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setReviewMode("mcq");
+              setRevealed(false);
+              setSelectedChoice(null);
+            }}
+            className={`rounded-xl px-3 py-2 text-sm ${reviewSession.mode === "mcq" ? "tab-item active" : "btn-secondary"}`}
+          >
+            {uiPrimary(copy.review.meaningMatch)}
           </button>
         </div>
-      ) : (
-        <QuizCard question={current} currentIndex={index} total={questions.length} onAnswer={handleAnswer} />
-      )}
+      </section>
+
+      {currentItem ? (
+        <section className="surface-card flow-shift p-4" key={currentItem.id}>
+          <p className="word-display">{currentItem.chinese}</p>
+
+          {reviewSession.mode === "flashcard" ? (
+            <>
+              {revealed ? (
+                <div className="mt-3 text-sm text-[var(--text-secondary)]">
+                  <p className="pinyin-text">{currentItem.pinyin}</p>
+                  <p className="gloss-text mt-1">{currentItem.english}</p>
+                </div>
+              ) : (
+                <button type="button" onClick={() => setRevealed(true)} className="btn-secondary mt-3 px-3 py-2 text-sm">
+                  Reveal answer
+                </button>
+              )}
+            </>
+          ) : (
+            <>
+              <div className="mt-3 grid gap-2">
+                {mcqQuestion?.choices?.map((choice) => (
+                  <button
+                    key={choice}
+                    type="button"
+                    onClick={() => setSelectedChoice(choice)}
+                    className={`btn-secondary px-3 py-2 text-left text-sm ${selectedChoice === choice ? "border-[#8faa95] bg-[#e4ece5]" : ""}`}
+                  >
+                    {choice}
+                  </button>
+                ))}
+              </div>
+              {selectedChoice ? (
+                <p className="copy-secondary mt-2">
+                  {selectedChoice === mcqQuestion?.correctAnswer ? "Correct" : `Answer: ${mcqQuestion?.correctAnswer}`}
+                </p>
+              ) : null}
+            </>
+          )}
+
+          {(reviewSession.mode === "flashcard" ? revealed : Boolean(selectedChoice)) ? (
+            <div className="mt-4 grid grid-cols-2 gap-2">
+              {ratingButtons.map((rating) => (
+                <button
+                  key={rating.key}
+                  type="button"
+                  onClick={() => {
+                    recordReviewRating(currentItem.id, rating.key);
+                    setRevealed(false);
+                    setSelectedChoice(null);
+                  }}
+                  className={`rounded-xl px-3 py-2 text-sm font-semibold ${rating.className}`}
+                >
+                  {uiPrimary(copy.review[rating.key])}
+                </button>
+              ))}
+            </div>
+          ) : null}
+        </section>
+      ) : null}
     </AppShell>
   );
 }
-

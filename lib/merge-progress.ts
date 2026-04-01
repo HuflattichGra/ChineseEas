@@ -43,26 +43,35 @@ export function computeNextStreak(prevLastStudyDate: string | undefined, prevStr
   return 1;
 }
 
-export function mergeProgress(localProgress: UserProgress, remoteProgress?: UserProgress | null): UserProgress {
-  const localLearned = new Set(localProgress.learnedItemIds ?? []);
-  const remoteLearned = new Set(remoteProgress?.learnedItemIds ?? []);
-  const localFavorite = new Set(localProgress.favoriteItemIds ?? []);
-  const remoteFavorite = new Set(remoteProgress?.favoriteItemIds ?? []);
-
-  const learnedItemIds = Array.from(new Set([...localLearned, ...remoteLearned]));
-  const favoriteItemIds = Array.from(new Set([...localFavorite, ...remoteFavorite]));
-
-  const localDate = parseDate(localProgress.lastStudyDate);
-  const remoteDate = parseDate(remoteProgress?.lastStudyDate);
-
-  let lastStudyDate: string | undefined;
+function pickMostRecentDate(a?: string, b?: string): string | undefined {
+  const localDate = parseDate(a);
+  const remoteDate = parseDate(b);
   if (localDate && remoteDate) {
-    lastStudyDate = localDate > remoteDate ? isoDate(localDate) : isoDate(remoteDate);
-  } else if (localDate) {
-    lastStudyDate = isoDate(localDate);
-  } else if (remoteDate) {
-    lastStudyDate = isoDate(remoteDate);
+    return localDate > remoteDate ? isoDate(localDate) : isoDate(remoteDate);
   }
+  if (localDate) {
+    return isoDate(localDate);
+  }
+  if (remoteDate) {
+    return isoDate(remoteDate);
+  }
+  return undefined;
+}
+
+export function mergeProgress(localProgress: UserProgress, remoteProgress?: UserProgress | null): UserProgress {
+  const learnedItemIds = Array.from(new Set([...(localProgress.learnedItemIds ?? []), ...(remoteProgress?.learnedItemIds ?? [])]));
+  const favoriteItemIds = Array.from(new Set([...(localProgress.favoriteItemIds ?? []), ...(remoteProgress?.favoriteItemIds ?? [])]));
+  const wrongItemIds = Array.from(new Set([...(localProgress.wrongItemIds ?? []), ...(remoteProgress?.wrongItemIds ?? [])]));
+  const weeklyCompletedDates = Array.from(
+    new Set([...(localProgress.weeklyCompletedDates ?? []), ...(remoteProgress?.weeklyCompletedDates ?? [])]),
+  );
+
+  const reviewSchedule: Record<string, string> = {
+    ...(remoteProgress?.reviewSchedule ?? {}),
+    ...(localProgress.reviewSchedule ?? {}),
+  };
+
+  const lastStudyDate = pickMostRecentDate(localProgress.lastStudyDate, remoteProgress?.lastStudyDate);
 
   const today = parseDate(isoDate(new Date()));
   const mergedDate = parseDate(lastStudyDate);
@@ -82,10 +91,13 @@ export function mergeProgress(localProgress: UserProgress, remoteProgress?: User
     userId: remoteProgress?.userId ?? localProgress.userId,
     learnedItemIds,
     favoriteItemIds,
+    wrongItemIds,
+    reviewSchedule,
+    weeklyCompletedDates,
+    reminderEnabled: localProgress.reminderEnabled || remoteProgress?.reminderEnabled || false,
     lastStudyDate,
     currentStreak,
     totalLearnedCount: learnedItemIds.length,
     updatedAt: new Date().toISOString(),
   };
 }
-

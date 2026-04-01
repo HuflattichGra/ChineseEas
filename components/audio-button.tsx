@@ -1,17 +1,21 @@
 ﻿"use client";
 
+import { Volume2 } from "lucide-react";
 import { useState } from "react";
 
 interface AudioButtonProps {
   chinese: string;
   audioUrl?: string;
+  variant?: "pill" | "icon";
+  size?: "sm" | "md";
 }
 
-export function AudioButton({ chinese, audioUrl }: AudioButtonProps) {
+export function AudioButton({ chinese, audioUrl, variant = "pill", size = "md" }: AudioButtonProps) {
   const [playing, setPlaying] = useState(false);
 
   const playSpeechFallback = () => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      setPlaying(false);
       return;
     }
 
@@ -45,15 +49,30 @@ export function AudioButton({ chinese, audioUrl }: AudioButtonProps) {
     playSpeechFallback();
   };
 
+  const iconSize = size === "sm" ? 15 : 17;
+
+  if (variant === "icon") {
+    return (
+      <button
+        type="button"
+        onClick={handlePlay}
+        className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--line-soft)] bg-[var(--bg-soft)] text-[var(--text-secondary)] transition hover:bg-[#e7eee8]"
+        aria-label={`Play audio for ${chinese}`}
+      >
+        <Volume2 size={iconSize} />
+      </button>
+    );
+  }
+
   return (
     <button
       type="button"
       onClick={handlePlay}
-      className="rounded-full border border-[#c8d8ce] bg-[#f5faf6] px-3 py-1 text-xs font-medium text-[#496658] transition hover:border-[#9fb9aa] hover:text-[#335243]"
+      className="inline-flex items-center gap-1 rounded-full border border-[var(--line-soft)] bg-[var(--bg-soft)] px-3 py-1 text-xs font-medium text-[var(--text-secondary)] transition hover:bg-[#e7eee8]"
       aria-label={`Play audio for ${chinese}`}
     >
-      {playing ? "Playing..." : "Audio"}
+      <Volume2 size={iconSize} />
+      {playing ? "Playing" : "Play"}
     </button>
   );
 }
-

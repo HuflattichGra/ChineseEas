@@ -2,8 +2,8 @@
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Chinese Starter",
-  description: "A lightweight beginner Chinese learning app for everyday words and phrases.",
+  title: "ChineseEasy",
+  description: "Mobile-first Chinese vocabulary learning with daily missions and spaced review.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -13,4 +13,3 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   );
 }
-

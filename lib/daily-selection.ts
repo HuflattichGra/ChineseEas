@@ -29,27 +29,21 @@ function rotatePick<T>(arr: T[], count: number, seed: number): T[] {
   return result;
 }
 
-export function selectDailyItems(items: ContentItem[], date: string): Pick<TodayState, "dailyWordIds" | "dailyPhraseId"> {
+export function selectDailyItems(items: ContentItem[], date: string): Pick<TodayState, "dailyWordIds"> {
   const words = items.filter((item) => item.type === "word").sort((a, b) => a.sortOrder - b.sortOrder);
-  const phrases = items.filter((item) => item.type === "phrase").sort((a, b) => a.sortOrder - b.sortOrder);
   const seed = hashString(date);
-
-  const dailyWords = rotatePick(words, 3, seed).map((item) => item.id);
-  const dailyPhrase = rotatePick(phrases, 1, seed + 11)[0]?.id ?? phrases[0]?.id ?? "";
+  const dailyWords = rotatePick(words, 6, seed).map((item) => item.id);
 
   return {
     dailyWordIds: dailyWords,
-    dailyPhraseId: dailyPhrase,
   };
 }
 
 export function buildTodayState(items: ContentItem[], date: string): TodayState {
-  const { dailyWordIds, dailyPhraseId } = selectDailyItems(items, date);
+  const { dailyWordIds } = selectDailyItems(items, date);
   return {
     date,
     dailyWordIds,
-    dailyPhraseId,
     completedIds: [],
   };
 }
-

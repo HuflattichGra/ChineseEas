@@ -11,6 +11,10 @@ export function getDefaultProgress(): UserProgress {
   return {
     learnedItemIds: [],
     favoriteItemIds: [],
+    wrongItemIds: [],
+    reviewSchedule: {},
+    weeklyCompletedDates: [],
+    reminderEnabled: false,
     currentStreak: 0,
     totalLearnedCount: 0,
     updatedAt: nowISO(),
@@ -21,7 +25,6 @@ export function getDefaultTodayState(date = getTodayIsoDate()): TodayState {
   return {
     date,
     dailyWordIds: [],
-    dailyPhraseId: "",
     completedIds: [],
   };
 }
@@ -55,12 +58,18 @@ export function readProgressCache(): UserProgress {
     return getDefaultProgress();
   }
   const parsed = safeParseJSON<UserProgress>(localStorage.getItem(CACHE_KEYS.progress), getDefaultProgress());
+  const learnedItemIds = Array.from(new Set(parsed.learnedItemIds ?? []));
+  const favoriteItemIds = Array.from(new Set(parsed.favoriteItemIds ?? []));
+
   return {
     ...getDefaultProgress(),
     ...parsed,
-    learnedItemIds: Array.from(new Set(parsed.learnedItemIds ?? [])),
-    favoriteItemIds: Array.from(new Set(parsed.favoriteItemIds ?? [])),
-    totalLearnedCount: Array.from(new Set(parsed.learnedItemIds ?? [])).length,
+    learnedItemIds,
+    favoriteItemIds,
+    wrongItemIds: Array.from(new Set(parsed.wrongItemIds ?? [])),
+    reviewSchedule: parsed.reviewSchedule ?? {},
+    weeklyCompletedDates: Array.from(new Set(parsed.weeklyCompletedDates ?? [])),
+    totalLearnedCount: learnedItemIds.length,
   };
 }
 
@@ -80,6 +89,8 @@ export function mergeProgressCache(partial: Partial<UserProgress>): UserProgress
 
   next.learnedItemIds = Array.from(new Set(next.learnedItemIds));
   next.favoriteItemIds = Array.from(new Set(next.favoriteItemIds));
+  next.wrongItemIds = Array.from(new Set(next.wrongItemIds));
+  next.weeklyCompletedDates = Array.from(new Set(next.weeklyCompletedDates));
   next.totalLearnedCount = next.learnedItemIds.length;
   writeProgressCache(next);
   return next;
@@ -144,4 +155,3 @@ export function mergeReviewCache(partial: Partial<ReviewLocalState>): ReviewLoca
   writeReviewCache(next);
   return next;
 }
-
